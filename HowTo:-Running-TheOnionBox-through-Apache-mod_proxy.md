@@ -2,7 +2,7 @@
 
 This tutorial explains the steps necessary to operate The Onion Box behind a proxy, in particular behind Apache with mod_proxy.
 
-This is a feature supported by The Onion Box as of Release v2.1.2.
+This is a feature supported by The Onion Box as of Release [v2.1.2](https://github.com/ralphwetzel/theonionbox/releases/tag/v2.1.2).
 
 ***
 
