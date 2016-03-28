@@ -27,7 +27,7 @@ The filename provided via the command line has the precedence. The algorith expl
 
     -d | --debug
 
-Use the `-d | --debug` command line switch to enable The Box' Debug Mode. When enabled, The Box will output additional information in the console. Additionally it provides the option to transfer this information to the web interface. Clients may display these messages in the 'Message' section of the web interface.
+Use the `-d | --debug` command line switch to enable The Box' Debug Mode. When enabled, The Box will output additional information in the console.
 
     -h | --help
 
