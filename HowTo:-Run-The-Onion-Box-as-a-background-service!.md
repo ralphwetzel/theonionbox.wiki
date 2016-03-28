@@ -1,4 +1,4 @@
-# HowTo: Run The Onion Box as a background service
+## HowTo: Run The Onion Box as a background service
 
 This tutorial explains the steps necessary to launch **The Onion Box** as a background service on **init** based Linux systems. This is a feature supported by The Onion Box as of [Release v2.1](https://github.com/ralphwetzel/theonionbox/releases/tag/v2.1).
 
