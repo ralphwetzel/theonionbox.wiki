@@ -1,5 +1,11 @@
 ## HowTo: Running TheOnionBox through Apache mod_proxy
 
+This tutorial explains the steps necessary to operate The Onion Box behind a proxy, in particular behind Apache with mod_proxy.
+
+This is a feature supported by The Onion Box as of Release v2.1.2.
+
+***
+
 The initial prerequisite to operate The Box with mod_proxy is ... to correctly configure mod_proxy:
 
 For the following example lets assume that your Onion Box is at `192.168.178.46:8080` in your local (home) network.
