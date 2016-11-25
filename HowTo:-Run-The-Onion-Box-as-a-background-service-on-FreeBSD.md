@@ -1,5 +1,7 @@
 ## HowTo: Run The Onion Box as a background service on FreeBSD
 
+**THIS IS CURRENTLY EXPERIMENTAL!!**
+
 This tutorial explains the steps necessary to launch **The Onion Box** as a background service on FreeBSD. This is a feature supported by The Onion Box as of [Release v3.0.5](https://github.com/ralphwetzel/theonionbox/releases/tag/v3.0.5).
 
 Let's assume, you've stored your OnionBox files in a directory called `/usr/home/pi/theonionbox`. Your intension is to run The Box as user `pi` (which is by far better then operating it as `root`!).
@@ -15,7 +17,7 @@ Let's assume, you've stored your OnionBox files in a directory called `/usr/home
 * Copy the altered init script to `/usr/local/etc/rc.d`: `sudo cp ./theonionbox.sh /usr/local/etc/rc.d/theonionbox`
 * Change to `/usr/local/etc/rc.d`: `cd /usr/local/etc/rc.d`
 * Make sure the script you've copied before to `/usr/local/etc/rc.d` is executable: `sudo chmod 755 ./theonionbox`
-* Register this service to the system: `sudo echo "theonionbox_enable=YES" >>/etc/rc.conf`
+* Register this service to the system: `sudo echo 'theonionbox_enable="YES"' >>/etc/rc.conf`
 * Check that everything works so far: Launch your Onion Box for the first time as a service `sudo service theonionbox start`. This should give you no error messages.
 * Check that your Onion Box is active: `sudo service theonionbox status` should tell you `theonionbox is running as pid xxx.` ... yet might complain about a `$command_interpreter` mismatch - which isn't polite but doesn't hurt.
 * That's it!
