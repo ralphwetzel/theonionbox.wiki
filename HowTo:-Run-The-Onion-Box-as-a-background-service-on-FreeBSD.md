@@ -1,7 +1,5 @@
 ## HowTo: Run The Onion Box as a background service on FreeBSD
 
-**THIS IS CURRENTLY EXPERIMENTAL!!**
-
 This tutorial explains the steps necessary to launch **The Onion Box** as a background service on FreeBSD. This is a feature supported by The Onion Box as of [Release v3.1](https://github.com/ralphwetzel/theonionbox/releases/tag/v3.1).
 
 Let's assume, you've stored your OnionBox files in a directory called `/usr/home/pi/theonionbox`. Your intension is to run The Box as user `pi` (which is by far better then operating it as `root`!).
